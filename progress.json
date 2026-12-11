@@ -1,1 +1,21 @@
-{"tree_algorithms": "1/16", "slidingWindowProblems": "3/11", "dynamic_programming": "6/23", "graph_algorithms": "6/36", "sorting_searching": "16/35", "introductory_problems": "23/24", "total_solved": "55/400"}
+{
+    "advanced_techniques": "0/25",
+    "constr_problems": "0/8",
+    "graph_algorithms": "6/36",
+    "additional_problemsI": "0/30",
+    "range_queries": "0/25",
+    "bitwise_ops": "0/11",
+    "introductory_problems": "23/24",
+    "dynamic_programming": "6/23",
+    "interactive_problems": "0/6",
+    "slidingWindowProblems": "3/11",
+    "advanced_graphProblems": "0/28",
+    "counting_problems": "0/18",
+    "string_algorithms": "0/21",
+    "maths": "0/37",
+    "tree_algorithms": "1/16",
+    "geometry": "0/16",
+    "additional_problemsII": "0/30",
+    "sorting_searching": "16/35",
+    "total_solved": "55/400"
+}
