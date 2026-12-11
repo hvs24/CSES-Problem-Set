@@ -6,6 +6,7 @@ def main():
 
     else:
         #problem is to find a subsequence whose sum is equal to the half sum
+        #but we need not to do backtracking or complete search here
         half_sum=total_sum//2
         print('YES')
         set1,set2=[],[]
