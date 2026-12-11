@@ -1,23 +1,24 @@
 # My Solutions to CSES problem sets 
 This repository is to track my progress and record my approaches to the problems at different points of time.
 
-|Problem Set|![Dynamic JSON Badge](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fexplorer-rancho%2FCSES-Problem-Set%2Fmain%2Fprogress.json&query=%24.total_solved&label=)|
-|---|------|
-|Introductory Problems|![Dynamic JSON Badge](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fexplorer-rancho%2FCSES-Problem-Set%2Fmain%2Fprogress.json&query=%24.introductory_problems&label=)|
-|Sorting and Searching|![Dynamic JSON Badge](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fexplorer-rancho%2FCSES-Problem-Set%2Fmain%2Fprogress.json&query=%24.sorting_searching&label=)|
-|Dynamic Programming|![Dynamic JSON Badge](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fexplorer-rancho%2FCSES-Problem-Set%2Fmain%2Fprogress.json&query=%24.dynamic_programming&label=)|
-|Graph Algorithms|![Dynamic JSON Badge](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fexplorer-rancho%2FCSES-Problem-Set%2Fmain%2Fprogress.json&query=%24.graph_algorithms&label=)|
-|Range Queries|![Dynamic JSON Badge](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fexplorer-rancho%2FCSES-Problem-Set%2Fmain%2Fprogress.json&query=%24.range_queries&label=)|
-|Tree Algorithms|![Dynamic JSON Badge](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fexplorer-rancho%2FCSES-Problem-Set%2Fmain%2Fprogress.json&query=%24.tree_algorithms&label=)|
-|Mathematics|![Dynamic JSON Badge](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fexplorer-rancho%2FCSES-Problem-Set%2Fmain%2Fprogress.json&query=%24.maths&label=)|
-|String Algorithms|![Dynamic JSON Badge](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fexplorer-rancho%2FCSES-Problem-Set%2Fmain%2Fprogress.json&query=%24.string_algorithms&label=)|
-|Geometry|![Dynamic JSON Badge](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fexplorer-rancho%2FCSES-Problem-Set%2Fmain%2Fprogress.json&query=%24.geometry&label=)|
-|Advanced Techniques|![Dynamic JSON Badge](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fexplorer-rancho%2FCSES-Problem-Set%2Fmain%2Fprogress.json&query=%24.advanced_techniques&label=)|
-|Sliding Window Porblems|![Dynamic JSON Badge](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fexplorer-rancho%2FCSES-Problem-Set%2Fmain%2Fprogress.json&query=%24.slidingWindowProblems&label=)|
-|Interactive Problems|![Dynamic JSON Badge](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fexplorer-rancho%2FCSES-Problem-Set%2Fmain%2Fprogress.json&query=%24.interactive_problems&label=)|
-|Bitwise Opertions|![Dynamic JSON Badge](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fexplorer-rancho%2FCSES-Problem-Set%2Fmain%2Fprogress.json&query=%24.bitwise_ops&label=)|
-|Construction Problems|![Dynamic JSON Badge](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fexplorer-rancho%2FCSES-Problem-Set%2Fmain%2Fprogress.json&query=%24.constr_problems&label=)|
-|Advanced Graph Problems|![Dynamic JSON Badge](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fexplorer-rancho%2FCSES-Problem-Set%2Fmain%2Fprogress.json&query=%24.advanced_graphProblems&label=)|
-|Counting Problems|![Dynamic JSON Badge](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fexplorer-rancho%2FCSES-Problem-Set%2Fmain%2Fprogress.json&query=%24.counting_problems&label=)|
-|Additional Problems I|![Dynamic JSON Badge](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fexplorer-rancho%2FCSES-Problem-Set%2Fmain%2Fprogress.json&query=%24.additional_problemsI&label=)|
-|Additional Problems II|![Dynamic JSON Badge](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fexplorer-rancho%2FCSES-Problem-Set%2Fmain%2Fprogress.json&query=%24.additional_problemsII&label=)|
+|Problem Set||
+|--------|:---|
+|Introductory Problems|![Dynamic JSON Badge](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fhvs24%2FCSES-Problem-Set%2Fmain%2Fprogress.json&query=introductory_problems&style=flat&label=%20&color=green)|
+|Sorting and Searching|![Dynamic JSON Badge](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fhvs24%2FCSES-Problem-Set%2Fmain%2Fprogress.json&query=sorting_searching&style=flat&label=%20&color=green)|
+|Dynamic Programming|![Dynamic JSON Badge](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fhvs24%2FCSES-Problem-Set%2Fmain%2Fprogress.json&query=dynamic_programming&style=flat&label=%20&color=green)|
+|Graph Algorithms|![Dynamic JSON Badge](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fhvs24%2FCSES-Problem-Set%2Fmain%2Fprogress.json&query=graph_algorithms&style=flat&label=%20&color=green)|
+|Range Queries|![Dynamic JSON Badge](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fhvs24%2FCSES-Problem-Set%2Fmain%2Fprogress.json&query=range_queries&style=flat&label=%20&color=green)|
+|Tree Algorithms|![Dynamic JSON Badge](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fhvs24%2FCSES-Problem-Set%2Fmain%2Fprogress.json&query=tree_algorithms&style=flat&label=%20&color=green)|
+|Mathematics|![Dynamic JSON Badge](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fhvs24%2FCSES-Problem-Set%2Fmain%2Fprogress.json&query=maths&style=flat&label=%20&color=green)|
+|String Algorithms|![Dynamic JSON Badge](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fhvs24%2FCSES-Problem-Set%2Fmain%2Fprogress.json&query=string_algorithms&style=flat&label=%20&color=green)|
+|Geometry|![Dynamic JSON Badge](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fhvs24%2FCSES-Problem-Set%2Fmain%2Fprogress.json&query=geometry&style=flat&label=%20&color=green)|
+|Advanced Techniques|![Dynamic JSON Badge](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fhvs24%2FCSES-Problem-Set%2Fmain%2Fprogress.json&query=advanced_techniques&style=flat&label=%20&color=green)|
+|Sliding Window Porblems|![Dynamic JSON Badge](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fhvs24%2FCSES-Problem-Set%2Fmain%2Fprogress.json&query=slidingWindowProblems&style=flat&label=%20&color=green)|
+|Interactive Problems|![Dynamic JSON Badge](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fhvs24%2FCSES-Problem-Set%2Fmain%2Fprogress.json&query=interactive_problems&style=flat&label=%20&color=green)|
+|Bitwise Opertions|![Dynamic JSON Badge](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fhvs24%2FCSES-Problem-Set%2Fmain%2Fprogress.json&query=bitwise_ops&style=flat&label=%20&color=green)|
+|Construction Problems|![Dynamic JSON Badge](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fhvs24%2FCSES-Problem-Set%2Fmain%2Fprogress.json&query=constr_problems&style=flat&label=%20&color=green)|
+|Advanced Graph Problems|![Dynamic JSON Badge](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fhvs24%2FCSES-Problem-Set%2Fmain%2Fprogress.json&query=advanced_graphProblems&style=flat&label=%20&color=green)|
+|Counting Problems|![Dynamic JSON Badge](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fhvs24%2FCSES-Problem-Set%2Fmain%2Fprogress.json&query=counting_problems&style=flat&label=%20&color=green)|
+|Additional Problems I|![Dynamic JSON Badge](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fhvs24%2FCSES-Problem-Set%2Fmain%2Fprogress.json&query=additional_problemsI&style=flat&label=%20&color=green)|
+|Additional Problems II|![Dynamic JSON Badge](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fhvs24%2FCSES-Problem-Set%2Fmain%2Fprogress.json&query=additional_problemsII&style=flat&label=%20&color=green)|
+|Total Solved|![Dynamic JSON Badge](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fhvs24%2FCSES-Problem-Set%2Fmain%2Fprogress.json&query=total_solved&style=flat&label=%20&color=green)|

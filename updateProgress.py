@@ -7,7 +7,8 @@ def list_dir():
 def count_blobs(directories):
     total=0
     for i in directories.keys():
-        directories[i]=sum(1 for j in os.listdir(f"./{i}") if os.path.isfile(f"./{i}/{j}") and j.endswith(".py"))
+        directories[i] = 0
+        directories[i] += sum(1 for j in os.listdir(f"./{i}") if os.path.isfile(f"./{i}/{j}") and j.endswith(".py"))
         total+=directories[i]
     directories["total_solved"]=total
 
